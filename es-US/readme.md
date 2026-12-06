@@ -4,7 +4,7 @@ and Norwegian.
 
 ![February 1858 Law](texas1858.jpg)
 
-So, in a sense, these languages have been, at least once, regarded as "working" 
+So, in a sense, these languages have been, at least once, regarded as "working 
 languages" of the State; we commemorate this resolution by setting the 
 Spanish_US keyboard layout to this Texas 1858 (742 in hexadecimal) resolution. 
 
